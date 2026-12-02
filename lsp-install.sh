@@ -4,12 +4,12 @@ set -xe
 
 echo "================== node lsps =================="
 
-npm i -g @prisma/language-server &&
-npm i -g pyright &&
-npm i -g typescript-language-server &&
-npm i -g intelephense &&
-npm i -g livedown &&
-npm install -g perlnavigator-server
+bun add -g @prisma/language-server &&
+bun add -g pyright &&
+bun add -g typescript-language-server &&
+bun add -g intelephense &&
+bun add -g livedown &&
+bun add -g perlnavigator-server
 
 echo "================== cargo lsps =================="
 
