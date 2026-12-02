@@ -93,7 +93,6 @@
 (straight-use-package 'org)
 (straight-use-package 'orgnote)
 (straight-use-package 'gruber-darker-theme)
-(straight-use-package 'todoist)
 (straight-use-package 'twig-mode)
 
 ;; for debug
@@ -225,9 +224,10 @@
 
 ;; theme
 
-(if (eq window-system 'w32)
-    (load-theme 'jblow t)
-  (load-theme 'gruber-darker t))
+;; (if (eq window-system 'w32)
+;;     (load-theme 'jblow t)
+(load-theme 'gruber-darker t)
+;;   )
 
 
 (add-hook 'prog-mode-hook 'highlight-numbers-mode)
